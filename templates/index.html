@@ -1,0 +1,23 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chuck Norris Jokes</title>
+    <link rel="stylesheet" href="{% static 'css/styles.css' %}" />
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="{% static 'js/script.js' %}"></script>
+  </head>
+  <body>
+    <div class="joke-container">
+      <div class="title">Chuck Norris Jokes</div>
+
+      <div class="joke-text">Chuck Norris counted to infinity. Twice.</div>
+
+      <button class="joke-btn">New Joke</button>
+
+      <div class="footer">Powered by UTRGV Vaqueros @ 3342</div>
+    </div>
+  </body>
+</html>
